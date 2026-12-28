@@ -24,8 +24,10 @@ soldan sağa: düz hali, gerçek model, gerçek hareket, ışık, yağmur, darbe
 ## bilmen gerekenler
 
 - sonuç videodakinin birebir aynısı çıkmaz, her seferinde biraz farklı yapıyor.
-- videodaki sahne bu promptlardan önce, aynı altı adımla ama çok daha fazla deneme ve düzeltmeyle yapıldı. promptları ayrıca boş bir klasörde küçük boyda denedik.
-- render uzun sürer. ekran kartın zayıfsa önce küçük boyda dene.
+- videodaki sahne bu promptlardan önce, aynı altı adımla ama çok daha fazla deneme ve düzeltmeyle yapıldı.
+- bütün adımlar bir iki saat sürebilir. ekran kartın yoksa 1080x1920 render bir günü geçebilir, küçük boyda bırak.
+- biz promptları küçük boyda baştan sona denedik, tam boy videoyu bu denemede işlemedik.
+- cc by lisanslı model kullanırsan paylaşırken modeli yapanın adını yazman gerekiyor.
 
 ## videodaki modeller
 
